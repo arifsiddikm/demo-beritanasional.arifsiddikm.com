@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#e2e8f0"/>
+  <rect x="340" y="175" width="120" height="100" rx="8" fill="#94a3b8"/>
+  <circle cx="370" cy="200" r="18" fill="#cbd5e1"/>
+  <polygon points="340,275 400,215 460,275" fill="#cbd5e1"/>
+  <polygon points="390,255 430,225 460,275" fill="#b0bec5"/>
+  <text x="400" y="320" font-family="Arial, sans-serif" font-size="18" fill="#94a3b8" text-anchor="middle">BeritaNasional</text>
+</svg>
